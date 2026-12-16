@@ -2,10 +2,12 @@
 
 > 由 GitHub Actions 多源扫描自动发现。它是**候选库，不等同于已核验主表**；进入市场统计前仍需回溯一手公告并核验金额口径。
 
-当前候选：**54** 条。
+当前候选：**56** 条。
 
 | 首次发现 | 类别 | 来源 | 等级 | 状态/金额线索 | 项目 | 链接 |
 |---|---|---|:---:|---|---|---|
+| 2026-12-16T15:08:17+00:00 | large_scale_fire | bing_rss | C |  | 浙江宁波一厂房火灾致3死33伤 企业涉事人员被控制 | [打开](https://news.cctv.com/2026/12/11/ARTIO370F63XogFjgTJpF9nG261211.shtml) |
+| 2026-12-16T15:08:17+00:00 | large_scale_fire | bing_rss | C |  | 火灾 - 知乎 | [打开](https://www.zhihu.com/topic/19639964/hot) |
 | 2026-12-15T08:32:15+00:00 | material_fire | bing_rss | C |  | 建筑防火一、二、三、四级耐火等级划分详解（附耐火极限表） | [打开](https://wenku.baidu.com/view/5882d163f06527d3240c844769eae009581ba2d4.html) |
 | 2026-12-09T14:56:38+00:00 | official_sources | bing_rss | C |  | 中国餐馆当街火烧活狗 狗凄厉惨叫至死引全网愤怒（慎入） \| 凄厉惨叫 \| 残忍 \| 网友愤慨 \| 新唐人电视台 | [打开](https://www.ntdtv.com/gb/2026/12/04/a104156188.html) |
 | 2026-11-27T11:59:12+00:00 | official_sources | bing_rss | C |  | 历史性火灾列表 - 维基百科，自由的百科全书 | [打开](https://zh.wikipedia.org/wiki/%E5%8E%86%E5%8F%B2%E6%80%A7%E7%81%AB%E7%81%BE%E5%88%97%E8%A1%A8) |
