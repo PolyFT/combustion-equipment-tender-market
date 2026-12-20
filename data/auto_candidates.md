@@ -2,10 +2,11 @@
 
 > 由 GitHub Actions 多源扫描自动发现。它是**候选库，不等同于已核验主表**；进入市场统计前仍需回溯一手公告并核验金额口径。
 
-当前候选：**57** 条。
+当前候选：**58** 条。
 
 | 首次发现 | 类别 | 来源 | 等级 | 状态/金额线索 | 项目 | 链接 |
 |---|---|---|:---:|---|---|---|
+| 2026-12-20T04:59:25+00:00 | official_sources | bing_rss | C |  | 卤煮火烧：北京猪杂、老汤与火烧 - chinesefoodatlas.com | [打开](https://www.chinesefoodatlas.com/zh/foods/luzhu-huoshao) |
 | 2026-12-20T00:09:29+00:00 | large_scale_fire | bing_rss | C |  | 视频丨起火20分钟无人报警 山西太原金屋大厦火灾细节披露 | [打开](https://news.qq.com/rain/a/20261126A08CB700) |
 | 2026-12-16T15:08:17+00:00 | large_scale_fire | bing_rss | C |  | 浙江宁波一厂房火灾致3死33伤 企业涉事人员被控制 | [打开](https://news.cctv.com/2026/12/11/ARTIO370F63XogFjgTJpF9nG261211.shtml) |
 | 2026-12-16T15:08:17+00:00 | large_scale_fire | bing_rss | C |  | 火灾 - 知乎 | [打开](https://www.zhihu.com/topic/19639964/hot) |
